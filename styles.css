@@ -1,0 +1,93 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #CFD6EA;
+    color: #E28413;
+    }
+.Lisbon_image{
+    background-image: url(images/Lisboa_Background.jpg);
+    background-size: cover;
+    padding: 100px 20px;
+    display: block;
+    align-items: center;
+    font-size: 20px;
+    }
+h1,h2{
+    display: block;
+    flex-direction: column;
+    border: solid , #ffffff , 2px;
+    border-radius: 10px;
+    padding: 10px 10px 10px 10px;
+    margin: 30px 100px 30px 100px;
+    background-color: #000022;
+    color: #E28413;
+    }
+h1:hover {
+  border-radius: 10px;
+  transform: rotate(7deg);
+}
+h2:hover {
+  border-radius: 10px;
+  transform: rotate(7deg);
+}
+    
+img {
+  height: 150px;
+  width: 150px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+} 
+.Lisbon_attration{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    gap:10px;
+    background-color: #B0B2B8;
+}
+
+.Lisbon_attration img:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+  cursor: pointer;
+}
+
+#guide_card{
+    width: 200px;
+    height: 100px;
+    margin: 50px 50px 100px 220px;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-start;
+    text-align:center;
+    font-size: 9px;
+    background: #71816D;
+    color: #342A21;
+    border-bottom: 6px solid #F1E0C5;
+  }
+  
+  .guide_photo{
+    width:auto;
+    height:auto;
+    }
+    
+    .guide_info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10px;
+}
+.guide_info h3, .guide_info p, .guide_info h4 {
+    margin: 2px 0;
+}
+
+  
